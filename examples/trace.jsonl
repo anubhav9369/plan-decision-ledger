@@ -1,0 +1,4 @@
+{"ts": "2026-12-14T09:05:00+05:30", "step_id": "s1", "kind": "extract", "modality": "text", "ref": "evidence/charge.png", "actor": "agent"}
+{"ts": "2026-12-14T09:10:00+05:30", "step_id": "s1", "kind": "approve", "modality": "text", "ref": "evidence/charge.png", "actor": "anubhav"}
+{"ts": "2026-12-14T09:15:00+05:30", "step_id": "s2", "kind": "refine", "modality": "voice", "ref": "evidence/note-v1.txt", "actor": "anubhav", "note": "mention the original transaction id"}
+{"ts": "2026-12-14T09:40:00+05:30", "step_id": "s2", "kind": "approve", "modality": "text", "ref": "evidence/note-v2.txt", "actor": "anubhav"}
